@@ -1,5 +1,12 @@
 #
 # Project: SME-P2
+#
+# Authors : Renzo Rubiño and Gustavo Sutter
+# Universidad Autónoma de Madrid
+# This work has been partially supported by the Madrid Regional Government 
+# (Comunidad de Madrid) through the Industrial Doctorates grant program 
+# (Ref. IND2025/TIC-36481).
+#
 # Last review: 2026-12-13, by Renzo Rubiño.
 #
 # Copyright (C) 2026 Renzo Rubiño and Gustavo Sutter
